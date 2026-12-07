@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply antialiased;
+    }
+
+    body {
+        @apply bg-ink-50 text-ink-900 font-sans;
+    }
+}
+
+@layer components {
+    .admin-card {
+        @apply rounded-xl border border-ink-200/80 bg-white shadow-sm;
+    }
+
+    .admin-stat {
+        @apply admin-card p-5;
+    }
+
+    .admin-table {
+        @apply min-w-full text-sm;
+    }
+
+    .admin-table th {
+        @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-ink-700/70;
+    }
+
+    .admin-table td {
+        @apply px-4 py-3 align-middle text-ink-900;
+    }
+
+    .admin-table tbody tr {
+        @apply border-t border-ink-100;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-lg bg-ink-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-ink-800;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-lg border border-ink-200 bg-white px-4 py-2 text-sm font-semibold text-ink-800 transition hover:bg-ink-50;
+    }
+
+    .badge {
+        @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-semibold;
+    }
+}
